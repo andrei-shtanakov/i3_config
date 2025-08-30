@@ -1,0 +1,7 @@
+#!/bin/bash
+# Самый простой способ - проверяем, есть ли ненулевая LED mask
+if xset q | grep -q "LED mask:  00000000"; then
+    echo "US"
+else
+    echo "RU"
+fi
